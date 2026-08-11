@@ -384,7 +384,7 @@ export const posts: Post[] = [];
 
 export const heroStats = [
   { value: "4", unit: "+", label: "Years in AI/ML", hint: "Logistics · e-commerce · supply chain" },
-  { value: "3", label: "Companies", hint: "Udaan → Meesho → project44" },
+  { value: "3", label: "Companies", hint: "project44 → Meesho → Udaan" },
   { value: "14", unit: "%↑", label: "Delay detection accuracy", hint: "Hybrid ML at project44" },
   { value: "9", unit: "%↑", label: "Order conversion", hint: "Seller ranking at Meesho" },
 ];

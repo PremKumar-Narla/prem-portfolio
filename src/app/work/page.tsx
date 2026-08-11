@@ -45,7 +45,7 @@ export default function WorkPage() {
                 Career rail
               </p>
               <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {[...experiences].reverse().map((exp, i) => {
+                {experiences.map((exp, i) => {
                   const types = Array.from(new Set(exp.roles.map((r) => r.type)));
                   const typeLabel =
                     types.length > 1 ? types.slice().reverse().join(" → ") : types[0];

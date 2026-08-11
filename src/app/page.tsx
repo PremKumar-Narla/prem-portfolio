@@ -178,8 +178,8 @@ export default function Home() {
 
             {/* Three companies as a progression ladder */}
             <div className="relative grid gap-px bg-ink-100 md:grid-cols-3">
-              {[...experiences].reverse().map((exp, i, arr) => {
-                const isCurrent = i === arr.length - 1;
+              {experiences.map((exp, i) => {
+                const isCurrent = i === 0;
                 const role = exp.roles[0];
                 return (
                   <div
@@ -222,8 +222,8 @@ export default function Home() {
 
             <footer className="flex flex-col gap-3 border-t border-ink-100 px-8 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-10">
               <p className="font-serif text-sm italic text-ink-500">
-                Udaan → Meesho → project44 — from demand forecasts to
-                real-time delay prediction.
+                project44 → Meesho → Udaan — from real-time delay prediction
+                back to demand forecasts.
               </p>
               <Link
                 href="/work"

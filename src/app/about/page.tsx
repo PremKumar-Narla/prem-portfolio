@@ -31,11 +31,12 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={0.1}>
                 <p className="mt-8 max-w-2xl font-serif text-lg italic leading-relaxed text-ink-700">
-                  Currently at Tempus AI, building clinical LLM infrastructure —
-                  RAG over EHR and genomic data, domain-adapted NLP, and the
-                  Spark pipelines beneath it. Before healthcare, four years of
-                  fraud detection and churn modeling. I&apos;m happiest in the
-                  gap between a model and the data feeding it.
+                  Currently at project44, building real-time logistics
+                  intelligence — delay prediction, exception classification,
+                  and the streaming Spark pipelines beneath it. Before
+                  logistics, four years across e-commerce and supply chain
+                  forecasting. I&apos;m happiest in the gap between a model
+                  and the data feeding it.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>

@@ -12,7 +12,7 @@ import { experiences } from "@/data/info";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Full work history — from clinical LLM infrastructure at Tempus AI to fraud detection at HCL Tech and churn modeling at TCS.",
+    "Full work history — from real-time logistics intelligence at project44 to seller ranking at Meesho and demand forecasting at Udaan.",
 };
 
 export default function WorkPage() {
@@ -25,8 +25,8 @@ export default function WorkPage() {
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="font-serif text-hero text-ink-950 max-w-3xl leading-tight">
-              The full timeline — from fraud streams and churn models to
-              shipping <span className="text-iris">clinical AI</span> in
+              The full timeline — from demand forecasts and seller ranking to
+              shipping <span className="text-iris">logistics AI</span> in
               production.
             </h1>
           </Reveal>
@@ -34,8 +34,8 @@ export default function WorkPage() {
             <p className="mt-6 max-w-2xl text-base text-ink-600 leading-relaxed">
               Three companies, four-plus years. One thread connecting them:
               getting models to behave in the real world — whether they&apos;re
-              scoring fraud at 1.2M events a day or retrieving oncology context
-              for a clinician.
+              ranking millions of marketplace listings or predicting shipment
+              delays before they happen.
             </p>
           </Reveal>
 

@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     "MLOps",
     "Data Engineering",
     "Premkumar Narla",
-    "Tempus AI",
+    "project44",
   ],
   authors: [{ name: profile.name }],
   openGraph: {

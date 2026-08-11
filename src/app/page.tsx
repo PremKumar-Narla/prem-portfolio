@@ -63,9 +63,9 @@ export default function Home() {
               <Reveal delay={0.1}>
                 <p className="mt-8 max-w-2xl text-lg text-ink-700 leading-relaxed">
                   I&apos;m {profile.short} — an AI/ML engineer with 4+ years
-                  shipping LLM systems, retrieval-augmented architectures, and
-                  the distributed data pipelines that feed them, across
-                  healthcare, finance, and telecom.
+                  shipping predictive models, streaming data pipelines, and
+                  the scalable inference services that put them into
+                  production, across logistics, e-commerce, and supply chain.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
@@ -159,11 +159,11 @@ export default function Home() {
             <header className="grid gap-6 border-b border-ink-100 px-8 py-7 sm:grid-cols-12 sm:items-end sm:px-10">
               <div className="sm:col-span-7">
                 <p className="font-serif text-3xl leading-none text-ink-950">
-                  Finance → Telecom → Healthcare AI
+                  Supply Chain → E-commerce → Logistics AI
                 </p>
                 <p className="mt-2 text-sm text-ink-600">
-                  Fraud detection and churn modeling, then clinical LLM
-                  infrastructure.
+                  Demand forecasting and seller ranking, then real-time
+                  logistics intelligence.
                 </p>
               </div>
               <div className="sm:col-span-5 sm:text-right">
@@ -222,8 +222,8 @@ export default function Home() {
 
             <footer className="flex flex-col gap-3 border-t border-ink-100 px-8 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-10">
               <p className="font-serif text-sm italic text-ink-500">
-                TCS → HCL&nbsp;Tech → Tempus&nbsp;AI — from fraud streams to
-                clinical RAG.
+                Udaan → Meesho → project44 — from demand forecasts to
+                real-time delay prediction.
               </p>
               <Link
                 href="/work"
@@ -241,9 +241,9 @@ export default function Home() {
       <Section id="now">
         <Reveal>
           <Eyebrow>Currently shipping</Eyebrow>
-          <SectionTitle>What I&apos;m building at Tempus AI right now.</SectionTitle>
+          <SectionTitle>What I&apos;m building at project44 right now.</SectionTitle>
           <SectionLead>
-            Three threads define this chapter — retrieval over clinical data, the
+            Three threads define this chapter — real-time delay prediction, the
             pipelines that feed it, and the deployment discipline that keeps it
             reliable.
           </SectionLead>

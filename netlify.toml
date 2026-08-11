@@ -1,0 +1,4 @@
+# Static export deploy (output: "export" in next.config.ts produces ./out)
+[build]
+  command = "npm run build"
+  publish = "out"

@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Premkumar Narla — Portfolio
 
-## Getting Started
+A multi-page portfolio for **Premkumar Narla** — AI/ML engineer building LLM
+systems, retrieval-augmented architectures, and the data pipelines that feed
+them across healthcare, finance, and telecom.
 
-First, run the development server:
+Design uses a **lime-on-paper** palette — cool ivory paper, near-black ink, and
+a vibrant lime accent. Headlines set in **Fraunces**, body in **Inter**, the
+wordmark in **Dancing Script**. (Theme ported from the
+[Venny-Portfolio](https://github.com/Narla-Venkata-Anand-Sai-Kumar/Venny-Portfolio)
+design system, with Premkumar's content.)
+
+## Stack
+
+- **Next.js 16** (App Router) + **React 19**
+- **TypeScript**
+- **Tailwind CSS v3** with a custom `paper` / `ink` / `iris` token scale
+- **Framer Motion** for restrained fade-up reveals
+- **next/font** loading Fraunces, Inter, and Dancing Script
+- **Lucide** for icons
+
+## Routes
+
+| Path | Purpose |
+|---|---|
+| `/` | Hero · Stat strip · Selected experience arc · Currently shipping · Tech stack · CTA |
+| `/about` | Long-form bio · skills orbit · tools of the trade · education |
+| `/work` | Career rail + full experience timeline (Tempus AI, HCL Tech, TCS) |
+| `/projects` | Filterable project grid with live GitHub repo OG cards |
+| `/contact` | Email · socials · GitHub card |
+| `/dark`, `/light` | Theme-forced variants of the home page (handy for screenshots) |
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All content lives in **`src/data/info.ts`** — `profile`, `experiences`,
+`projects`, `techStack`, `education`, `heroStats`, `nav`, and `socials`. Edit
+there; components read from it.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A few things worth updating before going live:
 
-## Learn More
+- **Email** — `profile.emailPersonal` currently uses the address from the
+  résumé (`premkumar@gmail.com`). Replace with the real contact email.
+- **Headshot** — the portrait card renders a `PN` monogram by default. Drop a
+  square photo into `public/` (e.g. `public/headshot.jpg`) and set
+  `profile.avatar = "/headshot.jpg"` to use a real photo.
+- **Résumé** — to add a downloadable résumé, place the PDF in `public/` and
+  link it where you like.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Netlify** — connect the repo; `netlify.toml` + `@netlify/plugin-nextjs`
+  handle the build. (Add the plugin if Netlify doesn't auto-install it.)
+- **Vercel** — import the repo; zero config.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Every route is statically prerendered, so it deploys cheaply anywhere that runs
+Next.js.
